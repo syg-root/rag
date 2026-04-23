@@ -4,8 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with th
 
 ## Project Overview
 
-RAGFlow frontend is a React/TypeScript application built with UmiJS:
-- **Components**: shadcn/ui
+RAGFlow frontend is a React/TypeScript application (migrated from UmiJS to Vite):
+- **Framework**: Vite + React 18 + React Router v7
+- **Components**: shadcn/ui + Radix UI primitives
 - **Styling**: Tailwind CSS
 - **State**: Zustand
 - **Data Fetching**: TanStack Query (React Query)

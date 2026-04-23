@@ -118,7 +118,7 @@ RAGFlow supports switching between Elasticsearch (default) and Infinity:
 
 ## Development Environment Requirements
 
-- Python 3.10-3.12
+- Python 3.12+
 - Node.js >=18.20.4
 - Docker & Docker Compose
 - uv package manager
